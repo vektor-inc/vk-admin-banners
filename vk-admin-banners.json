@@ -19,6 +19,15 @@
 	},
 	{
 		"type": "plugin",
+		"slug": "vk-wp-maintainer/vk-wp-maintainer.php",
+		"image_file": "ad_banner-vk-wp-maintainer-ja.jpg",
+		"link_url": "https://www.vektor-inc.co.jp/service/wordpress-plugins/vk-wp-maintainer/?rel=vkadmin",
+		"alt": "VK WP Maintainer",
+		"language": "ja",
+		"admin_url": false
+	},
+	{
+		"type": "plugin",
 		"slug": "vk-fullsite-installer/vk-fullsite-installer.php",
 		"image_file": "ad_banner-vk-fullsite-installer-ja.jpg",
 		"link_url": "https://vk-fullsite-installer.com/?rel=vkadmin",
